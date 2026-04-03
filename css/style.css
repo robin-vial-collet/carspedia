@@ -1,0 +1,52 @@
+@import url("https://fonts.googleapis.com/css2?family=Roboto");
+@import url("components/container.css");
+@import url("components/avatar.css");
+@import url("components/btn-red.css");
+@import url("components/banner.css");
+@import url("components/card.css");
+@import url("components/btn-blue.css");
+
+
+body { 
+	font-family: 'Lora', serif;
+	font-size: 18px;
+	margin: 0px;
+	background-color: rgb(100, 100, 100);
+	color: #D3D3D3;
+ }
+
+h1 {
+	color: #950606;
+}
+
+ h1, h2, h3 {
+ 	font-family: 'Roboto', sans-serif;
+ 	font-weight: bold;
+ 	color: #D3D3D3;
+
+ }
+
+#ferrari {
+	color: #FF2800;
+	font-size: 40px;
+}
+
+#porsche {
+	color: #FA2223;
+	font-size: 40px;
+}
+
+#bmw {
+	color: #0098D4;
+	font-size: 40px;
+}
+
+a {
+	text-decoration: none;
+	color: #D3D3D3;
+}
+
+img {
+	width: 300px;
+	height: 400px;
+}
